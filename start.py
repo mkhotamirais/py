@@ -36,14 +36,19 @@ str_f2 = f"Hello {var_num * 2} World!"  # Hello 20 World!
 str_f3 = f"The Price is {var_num:.2f} World!"  # The Price is 10.00 World! (2 digit di belakang koma float)
 # String Methods: .upper(), .lower(), .strip(), .replace(to, from), .split(','), .join(), others: https://www.w3schools.com/python/python_strings_methods.asp
 
-# 2. ------ Numbers
+# 2. ------ Numbers & Math
 # int
-l = 10
-m = int("10")
-n = 10.5
-o = float("10.5")
-p = 1j
-q = complex("1j")
+num_constructor = int(10)
+num_literal = 10
+float_constructor = float(10.5)
+float_literal = 10.5
+complex_constructor = complex(1j)
+complex_literal = 1j
+math_min = min(1, 2, 3)
+math_max = max(1, 2, 3)
+math_abs = abs(-10.5)
+math_pow = pow(2, 4) # 2 pangkat 4
+print(math_pow)
 
 # 3. ------ Boolean (bool)
 # hampir semua nilai dievaluasi "True"
